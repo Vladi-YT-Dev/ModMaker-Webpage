@@ -1,0 +1,6 @@
+{
+  "name": "Tonal — Material You 3 Design System",
+  "description": "Adaptive product interfaces and dynamic color tokens built on Google's Material You 3 design system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
